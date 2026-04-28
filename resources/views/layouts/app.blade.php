@@ -99,6 +99,25 @@
             font-size: 14px;
         }
         .muted { color: var(--muted); font-size: 13px; }
+        nav[role="navigation"] {
+            margin-top: 10px;
+        }
+        nav[role="navigation"] > div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        nav[role="navigation"] a,
+        nav[role="navigation"] span {
+            font-size: 13px;
+            line-height: 1;
+        }
+        nav[role="navigation"] svg {
+            width: 16px;
+            height: 16px;
+        }
         @media (max-width: 768px) {
             .grid-2 { grid-template-columns: 1fr; }
             .topbar { flex-direction: column; align-items: flex-start; }

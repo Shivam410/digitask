@@ -7,7 +7,7 @@
 
         @if($error)
             <div class="alert alert-error">{{ $error }}</div>
-        @elseif(empty($posts))
+        @elseif(!$posts || $posts->count() === 0)
             <p class="muted">No posts available.</p>
         @else
             <table>
@@ -28,6 +28,9 @@
                 @endforeach
                 </tbody>
             </table>
+            <div style="margin-top: 14px;">
+                {{ $posts->links() }}
+            </div>
         @endif
     </div>
 @endsection
